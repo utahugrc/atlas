@@ -39,7 +39,7 @@
     "@ugrc/utah-design-system": "^4.3.2",
     "@ugrc/utilities": "^5.0.0",
     "@utahdts/utah-design-system-header": "^5.2.0",
-    "es-toolkit": "^1.50.0",
+    "es-toolkit": "^1.53.1",
     "firebase": "^12.16.0",
     "ky": "^2.0.2",
     "lodash.startcase": "^4.4.0",
