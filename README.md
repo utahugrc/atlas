@@ -29,10 +29,11 @@ gcloud auth application-default login
 ```
 
 The `@ugrc/vite-plugin-google-secrets` plugin loads the configured secrets from Google
-Secret Manager whenever Vite loads its configuration, including development,
-production builds, tests, and preview. Fetched values replace existing environment
-values, and secret access failures stop startup or the build. CI also needs Google
-Cloud credentials with permission to access the configured secrets.
+Secret Manager for development, normal builds, and preview. Fetched values replace
+existing environment values, and secret access failures stop startup or the build.
+Vitest skips secret fetching. The pull request build uses `pnpm run build --mode ci`
+with placeholder values and does not require Google credentials. Its output is for
+build verification only and must not be deployed.
 
 ### Step 2 - Develop and Test
 

@@ -66,11 +66,12 @@ pnpm run build            # Production build
 ### Environment Variables
 
 The `@ugrc/vite-plugin-google-secrets` plugin loads `VITE_WEB_API`, `VITE_DISCOVER`,
-and `VITE_FIREBASE_CONFIG` into memory from Google Secret Manager on every Vite
-config run, including development, production, tests, and preview. Authenticate with
+and `VITE_FIREBASE_CONFIG` into memory from Google Secret Manager for development,
+normal builds, and preview. Authenticate with
 `gcloud auth application-default login` and ensure the account has permission
 to access those secrets. Fetched values replace existing process environment
-values. Secret access failures stop startup or the build.
+values. Secret access failures stop startup or the build. Vitest and builds using
+`--mode ci` skip secret fetching. CI builds use placeholders and must not be deployed.
 
 ### Branching & Releases
 
