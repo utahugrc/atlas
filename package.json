@@ -40,7 +40,7 @@
     "@ugrc/utilities": "^5.0.1",
     "@utahdts/utah-design-system-header": "^5.3.0",
     "es-toolkit": "^1.54.0",
-    "firebase": "^12.16.0",
+    "firebase": "^13.1.0",
     "ky": "^2.3.0",
     "lodash.startcase": "^4.4.0",
     "react": "^19.3.1",
@@ -74,7 +74,7 @@
     "prop-types": "^15.8.1",
     "tailwindcss": "^4.3.5",
     "tailwindcss-react-aria-components": "^2.2.0",
-    "typescript": "^6.0.3",
+    "typescript": "^7.0.2",
     "vite": "^8.4.4",
     "vite-plugin-package-version": "^1.1.0",
     "vitest": "^5.1.2"
