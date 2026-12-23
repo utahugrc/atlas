@@ -15,15 +15,16 @@ if (!process.env.VITE_FIREBASE_CONFIG) {
   secrets.VITE_FIREBASE_CONFIG = 'VITE_FIREBASE_CONFIG';
 }
 
-export default defineConfig({
+export default defineConfig(({ mode }) => ({
   optimizeDeps: {
     include: ['firebase/analytics', 'firebase/app', 'firebase/performance'],
   },
   plugins: [
-    googleSecrets({
-      projectId: process.env.PROJECT_ID ?? 'ut-dts-ugrc-atlas-dev',
-      secrets,
-    }),
+    mode !== 'ci' &&
+      googleSecrets({
+        projectId: process.env.PROJECT_ID ?? 'ut-dts-ugrc-atlas-dev',
+        secrets,
+      }),
     tailwindcss(),
     react(),
     loadVersion(),
@@ -49,4 +50,4 @@ export default defineConfig({
   test: {
     environment: 'happy-dom',
   },
-});
+}));
